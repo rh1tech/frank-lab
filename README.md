@@ -14,11 +14,12 @@ For production-ready boards, see the main [frank](https://github.com/rh1tech/fra
 |-------|--------|
 | `frank_air` | Work in progress |
 | `frank_core2` | Work in progress — pulled back from the released set |
-| `frank_pga` | Work in progress — single PGA2350, megafrank M2 pinout, composite + PS/2, 2-layer, hand-solderable |
-| `frank_pga2` | 1.00 ready for fab, untested — dual PGA2350 (Core2 link), 2-layer, hand-solderable |
+| `frank_pga_4layer` | Work in progress — the 4-layer FRANK PGA variant |
+| `frank_z0` | FRANK Z0 — RP2350B, TLV320 codec, PIO-USB, Pi header |
+| `frank_zx` | Work in progress — RP2350B, 40-key matrix, ESP-01 |
 | `dino_z80` | Work in progress — pulled back from the released set |
 | `xt8086_beta` | Work in progress — pulled back from the released set |
-| `frank_next_proto` | Prototype — superseded by FRANK Next, released |
+| `frank_next_proto` | Prototype — superseded by FRANK Next |
 
 ## Released from this repository
 
@@ -27,14 +28,15 @@ longer maintained here:
 
 | Was | Now |
 |-----|-----|
-| `frank_next` | [`hardware/frank_next`](https://github.com/rh1tech/frank/tree/master/hardware/frank_next) — the flagship |
-| `frank_core2_proto` | [`hardware/frank_core2_proto`](https://github.com/rh1tech/frank/tree/master/hardware/frank_core2_proto) — published as a prototype |
-| `frank_core2u` | [`hardware/frank_core2u`](https://github.com/rh1tech/frank/tree/master/hardware/frank_core2u) |
-| `oldskoolfrank` | [`hardware/oldskool`](https://github.com/rh1tech/frank/tree/master/hardware/oldskool) |
+| `frank_next2` | [`hardware/frank_next2`](https://github.com/rh1tech/frank/tree/master/hardware/frank_next2) — FRANK Next rev B, the flagship |
+| `frank_pga` | [`hardware/frank_pga`](https://github.com/rh1tech/frank/tree/master/hardware/frank_pga) — FRANK PGA |
+| `frank_pga2` | [`hardware/frank_pga2`](https://github.com/rh1tech/frank/tree/master/hardware/frank_pga2) — FRANK PGA2 |
+| `frank_mini` | [`hardware/frank_mini`](https://github.com/rh1tech/frank/tree/master/hardware/frank_mini) — FRANK Mini |
+| `frank_nano` | [`hardware/frank_nano`](https://github.com/rh1tech/frank/tree/master/hardware/frank_nano) — FRANK Nano |
 
-Each carries its KiCad project, gerbers, fabrication docs, 3D-printable case and an assembly
-guide in English and Russian. Board pages with full specifications are on
-[frank.rh1.tech](https://frank.rh1.tech/hardware).
+Boards released earlier (the first FRANK Next, Core 2U, Core 2 Proto, Old Skool FRANK) are now in
+[rh1tech/frank-archive](https://github.com/rh1tech/frank-archive). Board pages are on
+[frank.rh1.tech](https://frank.rh1.tech/).
 
 ## Author
 
