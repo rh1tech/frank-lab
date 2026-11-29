@@ -15,6 +15,7 @@ For production-ready boards, see the main [frank](https://github.com/rh1tech/fra
 | `frank_air` | Work in progress |
 | `frank_core2` | Work in progress — pulled back from the released set |
 | `frank_pga_4layer` | Work in progress — the 4-layer FRANK PGA variant |
+| `frank_pga2` | Work in progress — pulled back from the released set: two PGA2350 modules, the dual-die FRANK |
 | `frank_z0` | FRANK Z0 — RP2350B, TLV320 codec, PIO-USB, Pi header |
 | `frank_zx` | Work in progress — RP2350B, 40-key matrix, ESP-01 |
 | `dino_z80` | Work in progress — pulled back from the released set |
@@ -30,7 +31,6 @@ longer maintained here:
 |-----|-----|
 | `frank_next2` | [`hardware/frank_next2`](https://github.com/rh1tech/frank/tree/master/hardware/frank_next2) — FRANK Next rev B, the flagship |
 | `frank_pga` | [`hardware/frank_pga`](https://github.com/rh1tech/frank/tree/master/hardware/frank_pga) — FRANK PGA |
-| `frank_pga2` | [`hardware/frank_pga2`](https://github.com/rh1tech/frank/tree/master/hardware/frank_pga2) — FRANK PGA2 |
 | `frank_mini` | [`hardware/frank_mini`](https://github.com/rh1tech/frank/tree/master/hardware/frank_mini) — FRANK Mini |
 | `frank_nano` | [`hardware/frank_nano`](https://github.com/rh1tech/frank/tree/master/hardware/frank_nano) — FRANK Nano |
 
