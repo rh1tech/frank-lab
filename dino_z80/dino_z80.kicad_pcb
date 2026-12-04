@@ -1123,11 +1123,11 @@
 				)
 			)
 		)
-		(property "LCSC" "C138388"
+		(property "Description" "HDMI Type A receptacle, 19P SMD right angle, 4 shell legs (BOOMELE HDMI-001)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce9bdbfc-6033-48e4-a7fb-b5d714b6b8a2")
+			(uuid "3c7d6585-57ef-4ffe-87d3-d9aa1fa8b208")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1135,11 +1135,11 @@
 				)
 			)
 		)
-		(property "Description" "HDMI Type A receptacle, 19P SMD right angle, 4 shell legs (BOOMELE HDMI-001)"
+		(property "LCSC" "C138388"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c7d6585-57ef-4ffe-87d3-d9aa1fa8b208")
+			(uuid "ce9bdbfc-6033-48e4-a7fb-b5d714b6b8a2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39827,7 +39827,7 @@
 		(descr "SMD Solder Jumper, 3 pads, 0.7x1.0mm rounded outer pads, 0.3mm gaps, open")
 		(tags "solder jumper open")
 		(property "Reference" "JP7"
-			(at -2.189488 -0.227661 90)
+			(at 0.25 -9.4 180)
 			(layer "B.SilkS")
 			(uuid "3b60d807-cf3b-4b3a-b58f-e939109ee3ba")
 			(effects
@@ -85711,19 +85711,6 @@
 		(layer "Edge.Cuts")
 		(uuid "43b665e4-de47-4420-baf4-45f78460d4a8")
 	)
-	(gr_text "CD4069"
-		(at 241.8 51.7 0)
-		(layer "F.SilkS")
-		(uuid "6ff20d90-5d88-4e44-93d4-52fc7a6528cc")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.14)
-				(bold yes)
-			)
-			(justify left)
-		)
-	)
 	(gr_text "RESET"
 		(at 203.7 66.2 0)
 		(layer "F.SilkS")
@@ -85778,19 +85765,6 @@
 		(at 213.1 114.6 0)
 		(layer "F.SilkS")
 		(uuid "7d358d3d-d0ac-49aa-8e9b-2c39b7cc1a01")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.14)
-				(bold yes)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "TRN"
-		(at 238.2 51.7 0)
-		(layer "F.SilkS")
-		(uuid "b6810a1e-9f42-4f54-a430-7b4e8f0df1ab")
 		(effects
 			(font
 				(size 0.7 0.7)
@@ -86853,6 +86827,32 @@
 					(xy 265.217962 45.509177) (xy 265.353294 45.488265) (xy 265.512271 45.480805)
 				)
 			)
+		)
+	)
+	(gr_text "CD4069"
+		(at 246 51.7 0)
+		(layer "B.SilkS")
+		(uuid "6ff20d90-5d88-4e44-93d4-52fc7a6528cc")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.14)
+				(bold yes)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "TRN"
+		(at 236.2 51.7 0)
+		(layer "B.SilkS")
+		(uuid "b6810a1e-9f42-4f54-a430-7b4e8f0df1ab")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.14)
+				(bold yes)
+			)
+			(justify right mirror)
 		)
 	)
 	(segment
