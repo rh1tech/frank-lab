@@ -1603,6 +1603,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "100 nF"
 			(at 137.16 104.41 90)
 			(show_name no)
@@ -2011,8 +2022,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
 				)
 				(justify right)
 			)
@@ -2091,8 +2100,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
 				)
 				(justify right)
 			)

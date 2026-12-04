@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+	(descr "Combined LED (silk bar = cathode, pad 1): 0805 or 1206 SMD (1.75 mm land, 0.8 mm gap, no paste over the holes), or 3 mm THT LED at 2.54 mm pitch")
 	(tags "resistor handsolder")
 	(property "Reference" "R1"
 		(at 0 -1.651 180)
@@ -55,8 +55,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -0.227064 -0.735)
-		(end 0.227064 -0.735)
+		(start -0.2 -1.0)
+		(end 0.2 -1.0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -65,8 +65,8 @@
 		(uuid "f50bbb61-b9be-488f-84cd-f3f9c9abd0e5")
 	)
 	(fp_line
-		(start -0.227064 0.735)
-		(end 0.227064 0.735)
+		(start -0.2 1.0)
+		(end 0.2 1.0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -165,6 +165,16 @@
 			)
 		)
 	)
+	(fp_line
+		(start -2.55 -0.95)
+		(end -2.55 0.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2ec49c15-325f-4717-bcdf-4da1ac99bb78")
+	)
 	(pad "1" thru_hole circle
 		(at -1.263 0)
 		(size 1.7 1.7)
@@ -173,19 +183,17 @@
 		(remove_unused_layers no)
 		(uuid "11224f7f-81cf-4159-8942-a87dbbd16cf7")
 	)
-	(pad "1" smd roundrect
-		(at -1 0)
-		(size 1.2 1.4)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.208333)
-		(uuid "90669fb8-9c69-45a9-9e67-218d4cb52813")
+	(pad "1" smd rect
+		(at -1.2875 0)
+		(size 1.775 1.75)
+		(layers "F.Cu" "F.Mask")
+		(uuid "9869c339-3852-4235-9221-7979c2cb7c29")
 	)
-	(pad "2" smd roundrect
-		(at 1 0)
-		(size 1.2 1.4)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.208333)
-		(uuid "71afe2cd-d81a-487a-aa6c-6613d727ac37")
+	(pad "2" smd rect
+		(at 1.2875 0)
+		(size 1.775 1.75)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c92befd8-2ad6-4340-a9b6-2b193c09775b")
 	)
 	(pad "2" thru_hole circle
 		(at 1.263 0)

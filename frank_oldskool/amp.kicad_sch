@@ -1540,6 +1540,56 @@
 		)
 		(uuid "ff5299f6-94c8-42e3-90ec-6800832a6801")
 	)
+	(label "AMP_L_OP"
+		(at 181.61 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4851c265-efb1-4403-b84a-905e91f2b063")
+	)
+	(label "AMP_L_AC"
+		(at 111.76 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aaa6ed90-9f9d-4bf9-91c6-53d4d8ae4598")
+	)
+	(label "AMP_BIAS"
+		(at 128.27 130.81 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b32fca12-848d-4a7f-ab71-51740b4ca1f1")
+	)
+	(label "AMP_R_AC"
+		(at 111.76 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d12655b9-276b-4ec8-83b7-232f27451ea4")
+	)
+	(label "AMP_R_OP"
+		(at 181.61 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dcd0055c-7b45-4fc6-a24b-7beb48a389d3")
+	)
 	(hierarchical_label "AMP_IN_L"
 		(shape input)
 		(at 78.74 78.74 180)
@@ -1616,7 +1666,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FRANK:DIP-8_W7.94mm_P2.54mm"
+		(property "Footprint" "FRANK:DIP-8_SOIC-8_Universal"
 			(at 149.86 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1639,6 +1689,17 @@
 			)
 		)
 		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 149.86 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7950"
 			(at 149.86 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1839,6 +1900,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 129.54 102.87 0)
 			(hide yes)
@@ -2001,6 +2073,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 149.86 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17713"
 			(at 149.86 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2183,6 +2266,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 129.54 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 129.54 113.03 0)
 			(hide yes)
@@ -2355,6 +2449,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17520"
+			(at 90.17 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 90.17 72.39 0)
 			(hide yes)
@@ -2493,7 +2598,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FRANK:DIP-8_W7.94mm_P2.54mm"
+		(property "Footprint" "FRANK:DIP-8_SOIC-8_Universal"
 			(at 149.86 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2516,6 +2621,17 @@
 			)
 		)
 		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 149.86 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7950"
 			(at 149.86 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2716,6 +2832,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17520"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 97.79 72.39 0)
 			(hide yes)
@@ -2878,6 +3005,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 119.38 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 119.38 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3136,6 +3274,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 109.22 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "10 µF"
 			(at 109.474 115.824 90)
 			(show_name no)
@@ -3318,6 +3467,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17713"
+			(at 149.86 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 149.86 113.03 0)
 			(hide yes)
@@ -3479,6 +3639,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 186.69 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
 			(at 186.69 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3748,6 +3919,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 119.38 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 119.38 81.28 0)
 			(hide yes)
@@ -3967,7 +4149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "FRANK:DIP-8_W7.94mm_P2.54mm"
+		(property "Footprint" "FRANK:DIP-8_SOIC-8_Universal"
 			(at 165.1 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3990,6 +4172,17 @@
 			)
 		)
 		(property "Description" "Low-Power, Dual Operational Amplifiers, DIP-8/SOIC-8/TO-99-8"
+			(at 165.1 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7950"
 			(at 165.1 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4343,6 +4536,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 184.15 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "10 µF"
 			(at 184.404 115.824 90)
 			(show_name no)
@@ -4514,6 +4718,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 109.22 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 109.22 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4782,6 +4997,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 184.15 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "10 µF"
 			(at 184.404 105.664 90)
 			(show_name no)
@@ -4953,6 +5179,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 128.27 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 128.27 133.35 0)
 			(hide yes)
 			(show_name no)

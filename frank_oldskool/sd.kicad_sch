@@ -307,6 +307,280 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "FRANK:Conn_01x06"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "FRANK:PinHeader_1x06_P2.54mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "FRANK:GND"
 			(power global)
 			(pin_numbers
@@ -790,22 +1064,22 @@
 		)
 	)
 	(junction
-		(at 123.19 97.79)
+		(at 114.3 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6faedef-d247-4049-b6ac-2591f34f19ee")
 	)
 	(no_connect
-		(at 142.24 107.95)
+		(at 133.35 92.71)
 		(uuid "589f6ee3-167e-490e-8dd4-d89c1b16a04b")
 	)
 	(no_connect
-		(at 142.24 90.17)
+		(at 133.35 74.93)
 		(uuid "9e1d4163-59e9-4dd9-88d7-7e611ec08783")
 	)
 	(wire
 		(pts
-			(xy 123.19 92.71) (xy 123.19 97.79)
+			(xy 114.3 77.47) (xy 114.3 82.55)
 		)
 		(stroke
 			(width 0)
@@ -815,7 +1089,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 97.79) (xy 123.19 97.79)
+			(xy 133.35 82.55) (xy 114.3 82.55)
 		)
 		(stroke
 			(width 0)
@@ -825,7 +1099,7 @@
 	)
 	(hierarchical_label "CMD"
 		(shape input)
-		(at 142.24 95.25 180)
+		(at 133.35 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -834,9 +1108,20 @@
 		)
 		(uuid "0f28b9c8-1192-4730-a10b-b58e3987bcbe")
 	)
+	(hierarchical_label "CLK"
+		(shape input)
+		(at 152.4 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1bf46213-94b4-4afd-ae50-98579abfbf11")
+	)
 	(hierarchical_label "DAT0"
 		(shape input)
-		(at 142.24 105.41 180)
+		(at 133.35 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -845,9 +1130,31 @@
 		)
 		(uuid "63c1c3d4-ac29-4a46-8af2-5e5fa9d4df4a")
 	)
+	(hierarchical_label "DAT0"
+		(shape input)
+		(at 152.4 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "745f8f20-b1eb-483e-bec6-4226d6e8e832")
+	)
 	(hierarchical_label "CDDAT3"
 		(shape input)
-		(at 142.24 92.71 180)
+		(at 152.4 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "781379b6-4200-411e-8abd-58e0e81d4416")
+	)
+	(hierarchical_label "CDDAT3"
+		(shape input)
+		(at 133.35 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -856,9 +1163,20 @@
 		)
 		(uuid "7b201f4b-b7d9-4551-abed-f5334215f9bb")
 	)
+	(hierarchical_label "CMD"
+		(shape input)
+		(at 152.4 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "98ac689f-2077-493f-af93-403d849314d1")
+	)
 	(hierarchical_label "CLK"
 		(shape input)
-		(at 142.24 100.33 180)
+		(at 133.35 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -869,7 +1187,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 185.42 113.03 0)
+		(at 176.53 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -879,7 +1197,7 @@
 		(dnp no)
 		(uuid "33cb5654-bf3b-4776-a49e-cf74c7fed883")
 		(property "Reference" "#PWR103"
-			(at 185.42 119.38 0)
+			(at 176.53 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -890,8 +1208,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 115.57 0)
-			(hide yes)
+			(at 182.88 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -902,7 +1219,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 113.03 0)
+			(at 176.53 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -913,7 +1230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 113.03 0)
+			(at 176.53 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -924,7 +1241,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 185.42 113.03 0)
+			(at 176.53 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -947,8 +1264,8 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:GND")
-		(at 123.19 105.41 0)
+		(lib_id "FRANK:+3V3")
+		(at 152.4 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -956,9 +1273,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9bf4cde7-c4be-4f59-abcf-3be5b9dd886d")
-		(property "Reference" "#PWR059"
-			(at 123.19 111.76 0)
+		(fields_autoplaced yes)
+		(uuid "6f359694-82d2-4340-90f2-564ab045cfba")
+		(property "Reference" "#PWR0411"
+			(at 152.4 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -968,9 +1286,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 129.54 107.95 0)
-			(hide yes)
+		(property "Value" "+3V3"
+			(at 148.59 111.76 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -981,7 +1298,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 105.41 0)
+			(at 106.68 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -992,7 +1309,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 105.41 0)
+			(at 106.68 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 106.68 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a3a51e0-dceb-4321-b2d1-14c99624ad66")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/2e81912e-397c-4129-8da5-abf37a4f2667"
+					(reference "#PWR0411")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:GND")
+		(at 114.3 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bf4cde7-c4be-4f59-abcf-3be5b9dd886d")
+		(property "Reference" "#PWR059"
+			(at 114.3 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1003,7 +1398,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 123.19 105.41 0)
+			(at 114.3 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1026,8 +1421,8 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:+3V3")
-		(at 123.19 92.71 0)
+		(lib_id "FRANK:Conn_01x06")
+		(at 157.48 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1036,10 +1431,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c1a2ae57-9656-487c-92dd-1a634bf2fa14")
-		(property "Reference" "#PWR058"
-			(at 123.19 96.52 0)
-			(hide yes)
+		(uuid "a109f120-f07e-4c18-aa60-8a10a8b70dad")
+		(property "Reference" "J15"
+			(at 157.48 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1048,8 +1442,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 123.19 87.63 0)
+		(property "Value" "SD Module"
+			(at 157.48 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1058,8 +1452,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 123.19 92.71 0)
+		(property "Footprint" "FRANK:PinHeader_1x06_P2.54mm_Vertical"
+			(at 157.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1070,7 +1464,177 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 92.71 0)
+			(at 157.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Header for a plug-in micro-SD module (3V3, CS, MOSI, CLK, MISO, GND), SPI mode; alternative to J7, fit one card only"
+			(at 157.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AliExpress" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82745fe9-4e6c-4d32-8710-7e5ba632fdbc")
+		)
+		(pin "2"
+			(uuid "4478d58e-d785-4972-96a0-f32d1d44e7af")
+		)
+		(pin "3"
+			(uuid "a0034c34-ee91-4479-b9cc-057618bf48e9")
+		)
+		(pin "4"
+			(uuid "39de7e56-422d-44fe-b48e-dba89ab57755")
+		)
+		(pin "5"
+			(uuid "700bb743-0fc3-4349-9cf0-03f44723f037")
+		)
+		(pin "6"
+			(uuid "0b217c75-c9c7-4d2a-aeda-188c516ddad6")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/2e81912e-397c-4129-8da5-abf37a4f2667"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:+3V3")
+		(at 114.3 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c1a2ae57-9656-487c-92dd-1a634bf2fa14")
+		(property "Reference" "#PWR058"
+			(at 114.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 114.3 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1081,7 +1645,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 123.19 92.71 0)
+			(at 114.3 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1105,7 +1669,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 142.24 102.87 270)
+		(at 152.4 124.46 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1113,10 +1677,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cb64ad72-0f49-41b6-a9be-7d239255dc4a")
-		(property "Reference" "#PWR060"
-			(at 135.89 102.87 0)
+		(uuid "c1e025d2-f36b-47c0-a36b-a5548056a3cf")
+		(property "Reference" "#PWR0412"
+			(at 152.4 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1127,7 +1690,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 102.8699 90)
+			(at 148.59 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1138,7 +1701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 102.87 0)
+			(at 168.91 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1149,7 +1712,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 102.87 0)
+			(at 168.91 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3e26a39-f9af-423c-bac7-85f24bbc2355")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/2e81912e-397c-4129-8da5-abf37a4f2667"
+					(reference "#PWR0412")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:GND")
+		(at 133.35 87.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb64ad72-0f49-41b6-a9be-7d239255dc4a")
+		(property "Reference" "#PWR060"
+			(at 127 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1160,7 +1802,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 142.24 102.87 0)
+			(at 133.35 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1184,7 +1826,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:C")
-		(at 123.19 101.6 180)
+		(at 114.3 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1194,7 +1836,7 @@
 		(dnp no)
 		(uuid "dd634246-01ca-4fe8-bc4f-7812ab182c74")
 		(property "Reference" "C9"
-			(at 120.269 102.7684 0)
+			(at 111.379 87.5284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1205,7 +1847,7 @@
 			)
 		)
 		(property "Value" "100 nF 50 V"
-			(at 120.269 100.457 0)
+			(at 111.379 85.217 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1217,7 +1859,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:Combined_0805_CR"
-			(at 122.2248 97.79 0)
+			(at 113.3348 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1228,7 +1870,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1239,7 +1881,18 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1250,7 +1903,7 @@
 			)
 		)
 		(property "Capacitance" "100 nF"
-			(at 120.269 100.457 0)
+			(at 111.379 85.217 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1261,7 +1914,7 @@
 			)
 		)
 		(property "AliExpress" "https://www.aliexpress.com/item/33008008276.html"
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1272,7 +1925,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1283,7 +1936,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1294,7 +1947,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1305,7 +1958,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1316,7 +1969,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1327,7 +1980,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 123.19 101.6 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1354,7 +2007,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:Micro_SD_Card")
-		(at 165.1 97.79 0)
+		(at 156.21 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1365,7 +2018,7 @@
 		(fields_autoplaced yes)
 		(uuid "dfd949e8-2da7-4fad-9a77-49c9cbc5d0d9")
 		(property "Reference" "J7"
-			(at 165.735 78.74 0)
+			(at 156.845 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1375,7 +2028,7 @@
 			)
 		)
 		(property "Value" "104031-0811"
-			(at 165.735 81.28 0)
+			(at 156.845 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1385,7 +2038,7 @@
 			)
 		)
 		(property "Footprint" "FRANK:MicroSD_SMD_Long"
-			(at 194.31 90.17 0)
+			(at 185.42 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1396,7 +2049,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1407,7 +2060,7 @@
 			)
 		)
 		(property "Description" "Micro SD Card Socket"
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1418,7 +2071,7 @@
 			)
 		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005004214252441.html"
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1429,7 +2082,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1440,7 +2093,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1451,7 +2104,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1462,7 +2115,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1473,7 +2126,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1484,7 +2137,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 165.1 97.79 0)
+			(at 156.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

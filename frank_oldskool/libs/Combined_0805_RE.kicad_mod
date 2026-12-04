@@ -3,8 +3,8 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Combined resistor: 0805 hand-solder pads, or axial DIN0207 (1/4 W, 6.3 x 2.5 mm) lying flat at 7.62 mm pitch; DIN0204 fits with bent leads")
-	(tags "resistor handsolder 0805 axial DIN0207 combined")
+	(descr "Combined resistor: 0805 or 1206 SMD (elongated land, 0.8 mm gap), or axial DIN0207 (1/4 W, 6.3 x 2.5 mm) lying flat at 7.62 mm pitch; land and THT pad joined by a full-width 1.75 mm strip")
+	(tags "resistor handsolder 0805 1206 axial DIN0207 combined")
 	(property "Reference" "R1"
 		(at 5.55 0 270)
 		(layer "F.SilkS")
@@ -55,8 +55,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -0.227064 -0.735)
-		(end 0.227064 -0.735)
+		(start -0.2 -1.0)
+		(end 0.2 -1.0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -65,8 +65,8 @@
 		(uuid "04ba92f6-e0e6-4b07-a620-64dd556c4f41")
 	)
 	(fp_line
-		(start -0.227064 0.735)
-		(end 0.227064 0.735)
+		(start -0.2 1.0)
+		(end 0.2 1.0)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -173,57 +173,29 @@
 		(remove_unused_layers no)
 		(uuid "37c66cee-6fca-4471-96e4-5ea63250ea1b")
 	)
-	(pad "1" smd custom
-		(at -1.2 0)
-		(size 1.4 1.4)
+	(pad "1" smd rect
+		(at -1.2875 0)
+		(size 1.775 1.75)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(options
-			(clearance outline)
-			(anchor rect)
-		)
-		(primitives
-			(gr_poly
-				(pts
-					(xy -0.8 -0.7) (xy 0.8 -0.7) (xy 0.8 0.7) (xy -0.8 0.7)
-				)
-				(width 0)
-				(fill yes)
-			)
-			(gr_poly
-				(pts
-					(xy -2.61 -0.3) (xy 0 -0.3) (xy 0 0.3) (xy -2.61 0.3)
-				)
-				(width 0)
-				(fill yes)
-			)
-		)
-		(uuid "1e06506b-1ab4-4aca-ab74-bba4b6b09059")
+		(uuid "90f36d78-10e5-4dcb-a2ae-7d7108d57591")
 	)
-	(pad "2" smd custom
-		(at 1.2 0)
-		(size 1.4 1.4)
+	(pad "1" smd rect
+		(at -2.9925 0)
+		(size 1.635 1.75)
+		(layers "F.Cu" "F.Mask")
+		(uuid "3cd31ea9-ed09-4db1-8bba-b5c160f3c01e")
+	)
+	(pad "2" smd rect
+		(at 1.2875 0)
+		(size 1.775 1.75)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(options
-			(clearance outline)
-			(anchor rect)
-		)
-		(primitives
-			(gr_poly
-				(pts
-					(xy -0.8 -0.7) (xy 0.8 -0.7) (xy 0.8 0.7) (xy -0.8 0.7)
-				)
-				(width 0)
-				(fill yes)
-			)
-			(gr_poly
-				(pts
-					(xy 0 -0.3) (xy 2.61 -0.3) (xy 2.61 0.3) (xy 0 0.3)
-				)
-				(width 0)
-				(fill yes)
-			)
-		)
-		(uuid "d037ed39-e65e-45ff-87cd-0498fdfc35f3")
+		(uuid "c93f0d81-bee7-4d41-9e20-14c7beb2c553")
+	)
+	(pad "2" smd rect
+		(at 2.9925 0)
+		(size 1.635 1.75)
+		(layers "F.Cu" "F.Mask")
+		(uuid "fa59c136-d4c0-4ce8-b909-3bc57d792f6e")
 	)
 	(pad "2" thru_hole circle
 		(at 3.81 0)

@@ -178,7 +178,7 @@
 					)
 				)
 			)
-			(property "Footprint" "FRANK:SOP-16_P1.27mm"
+			(property "Footprint" "FRANK:DIP-16_SOIC-16_Universal"
 				(at 21.59 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1753,7 +1753,7 @@
 					)
 				)
 			)
-			(property "Footprint" "FRANK:SO-16"
+			(property "Footprint" "FRANK:SOP-16_3.9x9.9mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2948,7 +2948,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "LIBS:USB-TYPE-C-31-M-12_lib2"
+			(property "Footprint" "FRANK:USB_C_Receptacle"
 				(at 3.81 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4917,6 +4917,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 82.55) (xy 182.88 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8425ca99-80f3-45f3-8473-b9fbc6d55c08")
+	)
+	(wire
+		(pts
 			(xy 135.89 69.85) (xy 135.89 73.66)
 		)
 		(stroke
@@ -5077,7 +5087,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 77.47) (xy 214.63 77.47)
+			(xy 208.28 77.47) (xy 226.06 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5124,16 +5134,6 @@
 			(type default)
 		)
 		(uuid "c5707972-d59f-42c1-bb5f-c2d285cf6c4c")
-	)
-	(wire
-		(pts
-			(xy 177.8 82.55) (xy 182.88 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9df20bc-f076-4e3e-84c5-5095ad8bf670")
 	)
 	(wire
 		(pts
@@ -5455,6 +5455,16 @@
 		)
 		(uuid "0a0f101b-d42f-4c93-92d2-8fa00ae1e060")
 	)
+	(label "USB_MODE"
+		(at 208.28 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d551747-8c7c-4134-acea-b2baed68ffa7")
+	)
 	(label "UA3_DP"
 		(at 74.93 160.02 180)
 		(effects
@@ -5466,7 +5476,7 @@
 		(uuid "11907cc7-5d32-4815-82c7-80636e991dec")
 	)
 	(label "HUB_UP_DM"
-		(at 214.63 77.47 0)
+		(at 226.06 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5544,6 +5554,16 @@
 			(justify left bottom)
 		)
 		(uuid "60853ac8-3393-4a01-a541-21b690d274ec")
+	)
+	(label "HUB_VD33"
+		(at 231.14 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "696f6563-ed3e-42d8-9cd8-dcb121bd8f57")
 	)
 	(label "UA4_DM"
 		(at 74.93 167.64 180)
@@ -5706,7 +5726,7 @@
 		(uuid "f2fca2f6-5247-441c-8161-9e57067d7c78")
 	)
 	(label "HUB_UP_DP"
-		(at 177.8 82.55 180)
+		(at 165.1 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6204,6 +6224,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 72.39 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.vishay.com/docs/28952/mcs0402at-mct0603at-mcu0805at-mca1206at.pdf"
 			(at 72.39 38.1 0)
 			(hide yes)
@@ -6473,6 +6504,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 210.82 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 210.82 97.79 0)
 			(hide yes)
@@ -6688,7 +6730,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FRANK:74HC4052N"
+		(property "Footprint" "FRANK:DIP-16_SOIC-16_Universal"
 			(at 204.47 167.31 0)
 			(hide yes)
 			(show_name no)
@@ -6721,6 +6763,18 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C11350"
+			(at 204.47 267.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
 			)
 		)
 		(property "Height" "1.75"
@@ -7489,7 +7543,7 @@
 			)
 		)
 		(property "Value" "100 µF 16 V"
-			(at 80.264 70.104 0)
+			(at 81.534 70.104 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7533,7 +7587,7 @@
 			)
 		)
 		(property "Capacitance" "100 µF"
-			(at 80.264 70.104 0)
+			(at 81.534 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8475,7 +8529,7 @@
 			)
 		)
 		(property "Value" "1 µF 50 V"
-			(at 238.506 128.524 90)
+			(at 246.38 128.524 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8519,7 +8573,7 @@
 			)
 		)
 		(property "Capacitance" "1 µF"
-			(at 238.506 128.524 90)
+			(at 246.38 128.524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8585,7 +8639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FRANK:R_0805_2012Metric"
+		(property "Footprint" "FRANK:R_0805_1206_Universal"
 			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8618,7 +8672,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C27834"
 			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9071,8 +9125,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
 				)
 				(justify right)
 			)
@@ -9377,7 +9429,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7 µF 25 V"
+		(property "Value" "4.7 µF 16 V"
 			(at 246.126 147.574 90)
 			(hide yes)
 			(show_name no)
@@ -10002,6 +10054,17 @@
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-89"
 			(at 67.31 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6186"
+			(at 69.85 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10875,6 +10938,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 85.09 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "100 nF"
 			(at 86.106 74.93 0)
 			(show_name no)
@@ -11259,8 +11333,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
 				)
 				(justify right)
 			)
@@ -11418,7 +11490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FRANK:R_0805_2012Metric"
+		(property "Footprint" "FRANK:R_0805_1206_Universal"
 			(at 125.73 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11451,7 +11523,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C27834"
 			(at 125.73 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11725,6 +11797,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 55.88 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
 			(at 55.88 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -12259,7 +12342,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C15850"
 			(at 139.7 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12470,8 +12553,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
 				)
 				(justify right)
 			)
@@ -12550,9 +12631,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-					(color 255 0 0 1)
 				)
 			)
 		)
@@ -13249,6 +13327,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2297"
+			(at 64.77 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005007252088951.html"
 			(at 64.77 38.1 0)
 			(hide yes)
@@ -13552,7 +13641,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C49678"
 			(at 214.63 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)

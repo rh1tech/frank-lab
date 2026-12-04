@@ -1568,6 +1568,12 @@
 		(uuid "7896768b-d864-43b8-8a24-98b93865b9b4")
 	)
 	(junction
+		(at 166.37 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "872cf3b1-cad4-4d09-bbae-25a0dff95bd6")
+	)
+	(junction
 		(at 157.48 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1600,6 +1606,16 @@
 			(type default)
 		)
 		(uuid "08c4ab33-9066-43d1-bfa7-309471876ac2")
+	)
+	(wire
+		(pts
+			(xy 151.13 107.95) (xy 166.37 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d6d57cd-b598-4600-9886-568e4f7472ab")
 	)
 	(wire
 		(pts
@@ -1892,34 +1908,24 @@
 		(uuid "4a046c17-38aa-4b63-9c77-e09ecd14c0e0")
 	)
 	(label "TDA_VDD"
-		(at 151.13 85.09 0)
+		(at 157.48 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "677a90be-924f-4456-beeb-14752caa48a8")
 	)
 	(label "TDA_REF"
-		(at 151.13 80.01 0)
+		(at 166.37 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "69e21dcf-c8fa-43c0-a564-b2bf198fa7f7")
-	)
-	(label "TDA_REF"
-		(at 151.13 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "76782add-1ff2-4146-af4a-2de9abc6138f")
 	)
 	(hierarchical_label "TDA_LRCK"
 		(shape input)
@@ -2162,6 +2168,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 157.48 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17408"
 			(at 157.48 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2902,6 +2919,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 157.48 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "100 nF"
 			(at 154.686 92.964 90)
 			(show_name no)
@@ -3340,6 +3368,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17710"
+			(at 171.45 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 171.45 88.9 0)
 			(hide yes)
@@ -3587,6 +3626,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17408"
+			(at 179.07 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 179.07 102.87 0)
 			(hide yes)
@@ -3824,6 +3874,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 179.07 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17710"
 			(at 179.07 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4469,6 +4530,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17408"
+			(at 171.45 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 171.45 102.87 0)
 			(hide yes)
@@ -4947,6 +5019,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "AliExpress" "https://www.aliexpress.com/item/1005005945735199.html"
 			(at 171.45 127 0)
 			(hide yes)
@@ -5118,6 +5201,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 148.59 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Capacitance" "10 µF"
 			(at 145.796 92.964 90)
 			(show_name no)
@@ -5255,7 +5349,7 @@
 				)
 			)
 		)
-		(property "Value" "51 kΩ"
+		(property "Value" "30 kΩ"
 			(at 161.29 129.286 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,6 +5382,17 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
+			(at 161.29 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17621"
 			(at 161.29 127 0)
 			(hide yes)
 			(show_name no)
@@ -5459,6 +5564,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 161.29 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 161.29 115.57 0)
 			(hide yes)
 			(show_name no)

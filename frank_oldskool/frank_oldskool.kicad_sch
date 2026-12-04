@@ -1096,6 +1096,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 107.95) (xy 64.77 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3810e671-8a69-47d7-9bf4-29a1967e7b6f")
+	)
+	(wire
+		(pts
 			(xy 106.68 120.65) (xy 132.08 120.65)
 		)
 		(stroke
@@ -1156,7 +1166,17 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 95.25) (xy 88.9 95.25)
+			(xy 73.66 110.49) (xy 76.2 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54d7f573-2513-4e5f-bc68-b4eceda3ee3c")
+	)
+	(wire
+		(pts
+			(xy 73.66 95.25) (xy 76.2 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1316,7 +1336,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 92.71) (xy 77.47 92.71)
+			(xy 60.96 92.71) (xy 64.77 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1346,6 +1366,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 105.41) (xy 76.2 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0a53db2-09e3-4393-ad17-405c10b3c461")
+	)
+	(wire
+		(pts
 			(xy 106.68 106.68) (xy 132.08 106.68)
 		)
 		(stroke
@@ -1366,7 +1396,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 90.17) (xy 88.9 90.17)
+			(xy 73.66 90.17) (xy 76.2 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1425,7 +1455,7 @@
 		(uuid "fc68ec13-028a-440c-ac53-12b0d39ec860")
 	)
 	(label "M1_PS_MS_DAT"
-		(at 88.9 95.25 0)
+		(at 76.2 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1715,7 +1745,7 @@
 		(uuid "cc74b6ce-4ed3-4191-98f8-c69025f60272")
 	)
 	(label "M0_PS_MS_CLK"
-		(at 88.9 90.17 0)
+		(at 76.2 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1743,6 +1773,83 @@
 			(justify left bottom)
 		)
 		(uuid "ec0483e8-4a32-4bfa-a38a-6956bb9996cd")
+	)
+	(symbol
+		(lib_id "FRANK:+3V3")
+		(at 76.2 110.49 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cb9034b-ad29-4219-b3fd-49560da934d8")
+		(property "Reference" "#PWR0303"
+			(at 72.39 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 82.296 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 76.2 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44361884-dfc9-4760-9cf2-aae7973f2973")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61"
+					(reference "#PWR0303")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "FRANK:R")
@@ -1819,7 +1926,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C17513"
 			(at 189.23 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2010,6 +2117,86 @@
 		)
 	)
 	(symbol
+		(lib_id "FRANK:GND")
+		(at 60.96 107.95 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60061614-3972-417f-b825-5f26d7fac753")
+		(property "Reference" "#PWR0301"
+			(at 54.61 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 57.15 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 60.96 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cbd74c1-0873-4350-bc94-156178a60b07")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61"
+					(reference "#PWR0301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "FRANK:+3V3")
 		(at 210.82 50.8 270)
 		(unit 1)
@@ -2038,9 +2225,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-					(color 255 0 0 1)
 				)
 			)
 		)
@@ -2091,7 +2275,7 @@
 	)
 	(symbol
 		(lib_id "FRANK:GND")
-		(at 73.66 92.71 270)
+		(at 60.96 92.71 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -2103,7 +2287,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f8a3c7b-3b16-49c3-9c21-cc506564dde3")
 		(property "Reference" "#PWR01"
-			(at 67.31 92.71 0)
+			(at 54.61 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2114,7 +2298,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 92.7099 90)
+			(at 57.15 92.7099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2125,7 +2309,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 92.71 0)
+			(at 60.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2136,7 +2320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 92.71 0)
+			(at 60.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2147,7 +2331,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 92.71 0)
+			(at 60.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2244,7 +2428,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C17414"
 			(at 208.28 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2345,6 +2529,91 @@
 			(project "frank_oldskool"
 				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:Conn_01x03")
+		(at 68.58 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "acb1e642-fa46-4583-a0b3-77ffd8a5f624")
+		(property "Reference" "J14"
+			(at 69.85 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Power"
+			(at 69.85 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FRANK:PinSocket_1x03_P2.54mm_Vertical"
+			(at 68.58 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 68.58 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1206989a-8145-4521-a867-d8da572a85a6")
+		)
+		(pin "2"
+			(uuid "ba424e41-5908-4c90-93f7-baf7298b2bd3")
+		)
+		(pin "1"
+			(uuid "5e0e9576-67d6-494b-a6c1-70eb647b0a11")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61"
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -2884,7 +3153,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C17414"
 			(at 199.39 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3065,7 +3334,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C17513"
 			(at 189.23 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3404,9 +3673,9 @@
 		)
 	)
 	(symbol
-		(lib_id "FRANK:Conn_01x03")
-		(at 81.28 92.71 0)
-		(mirror y)
+		(lib_id "FRANK:VBUS")
+		(at 76.2 105.41 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3414,31 +3683,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dbfa0551-7d9b-4534-9e32-9f5333c0027b")
-		(property "Reference" "J1"
-			(at 82.55 87.63 0)
+		(uuid "d3ba25d6-65da-4213-82d0-5db4a8c40bbe")
+		(property "Reference" "#PWR0302"
+			(at 72.39 105.41 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "UART"
-			(at 82.55 97.79 0)
+		(property "Value" "VBUS"
+			(at 81.788 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "FRANK:PinSocket_1x03_P2.54mm_Vertical"
-			(at 81.28 92.71 0)
+		(property "Footprint" ""
+			(at 76.2 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3449,7 +3717,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 92.71 0)
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ce36b84-e39e-4996-b820-05c01d78c0be")
+		)
+		(instances
+			(project "frank_oldskool"
+				(path "/8c0b3d8b-46d3-4173-ab1e-a61765f77d61"
+					(reference "#PWR0302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FRANK:Conn_01x03")
+		(at 68.58 92.71 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbfa0551-7d9b-4534-9e32-9f5333c0027b")
+		(property "Reference" "J1"
+			(at 69.85 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "UART"
+			(at 69.85 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FRANK:PinSocket_1x03_P2.54mm_Vertical"
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3460,7 +3807,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 81.28 92.71 0)
+			(at 68.58 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3518,9 +3865,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.254)
-					(bold yes)
-					(color 255 0 0 1)
 				)
 			)
 		)

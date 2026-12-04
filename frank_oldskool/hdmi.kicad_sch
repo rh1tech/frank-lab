@@ -480,7 +480,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "LIBS:HDMI"
+			(property "Footprint" "FRANK:HDMI_Female"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3155,6 +3155,16 @@
 		)
 		(uuid "d54c23d7-9205-45e7-8703-a1d6bb6a3c0e")
 	)
+	(label "HDMI_5V"
+		(at 127 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e1c72e8c-b01a-44ee-9db7-dd852d613bab")
+	)
 	(hierarchical_label "D2P"
 		(shape input)
 		(at 144.78 128.27 0)
@@ -4197,6 +4207,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 130.81 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
 			(at 130.81 85.09 0)
 			(hide yes)
 			(show_name no)
