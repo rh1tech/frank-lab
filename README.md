@@ -14,7 +14,6 @@ For production-ready boards, see the main [frank](https://github.com/rh1tech/fra
 |-------|--------|
 | `frank_air` | Work in progress |
 | `frank_core2` | Work in progress — pulled back from the released set |
-| `frank_pga_4layer` | Work in progress — the 4-layer FRANK PGA variant |
 | `frank_pga2` | Work in progress — pulled back from the released set: two PGA2350 modules, the dual-die FRANK |
 | `frank_z0` | FRANK Z0 — RP2350B, TLV320 codec, PIO-USB, Pi header |
 | `frank_zx` | Work in progress — RP2350B, 40-key matrix, ESP-01 |
