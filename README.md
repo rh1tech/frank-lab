@@ -21,6 +21,7 @@ For production-ready boards, see the main [frank](https://github.com/rh1tech/fra
 | `dino_z80` | Work in progress — pulled back from the released set |
 | `xt8086_beta` | Work in progress — pulled back from the released set |
 | `frank_next_proto` | Prototype — superseded by FRANK Next |
+| `frank_oldskool` | FRANK Oldskool 2.00 — 2-layer, PGA2350, HDMI + VGA, TDA1545A or TDA1387T, two stacked USB-A |
 
 ## Released from this repository
 
