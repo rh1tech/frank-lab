@@ -20,7 +20,6 @@ For production-ready boards, see the main [frank](https://github.com/rh1tech/fra
 | `dino_z80` | Work in progress — pulled back from the released set |
 | `xt8086_beta` | Work in progress — pulled back from the released set |
 | `frank_next_proto` | Prototype — superseded by FRANK Next |
-| `frank_oldskool` | FRANK Oldskool 2.00 — 2-layer, PGA2350, HDMI + VGA, TDA1545A or TDA1387T, two stacked USB-A |
 
 ## Released from this repository
 
@@ -33,6 +32,7 @@ longer maintained here:
 | `frank_pga` | [`hardware/frank_pga`](https://github.com/rh1tech/frank/tree/master/hardware/frank_pga) — FRANK PGA |
 | `frank_mini` | [`hardware/frank_mini`](https://github.com/rh1tech/frank/tree/master/hardware/frank_mini) — FRANK Mini |
 | `frank_nano` | [`hardware/frank_nano`](https://github.com/rh1tech/frank/tree/master/hardware/frank_nano) — FRANK Nano |
+| `frank_oldskool` | [`hardware/frank_oldskool`](https://github.com/rh1tech/frank/tree/master/hardware/frank_oldskool) — FRANK Oldskool |
 
 Boards released earlier (the first FRANK Next, Core 2U, Core 2 Proto, Old Skool FRANK) are now in
 [rh1tech/frank-archive](https://github.com/rh1tech/frank-archive). Board pages are on
