@@ -1,0 +1,42 @@
+(version 1)
+# Rules taken from frank_z0 (ordered and built at JLC), adapted to frank_one references.
+
+# RP2350B QFN-80 (0.4 mm pitch, 0.22 mm pads leave 0.18 mm): allow 0.15 mm at their pads only.
+(rule "RP2350 QFN fine pitch"
+	(constraint clearance (min 0.15mm))
+	(condition "A.memberOfFootprint('U9') || B.memberOfFootprint('U9')"))
+
+# 0603 cap or resistor with its own power-rail via under the body: via ring to the other pad is 0.175 mm by design.
+(rule "Part with via: via to its other pad"
+	(constraint clearance (min 0.15mm))
+	(condition "A.memberOfFootprint('FRANK:*Metric_small_pads_Via*') && B.memberOfFootprint('FRANK:*Metric_small_pads_Via*')"))
+
+# RP2350 VREG blocks (U9): 0603 small-pad caps and the LX/1V1 escape between them use 0.15 mm, like the QFN pads.
+(rule "RP2350 VREG blocks"
+	(constraint clearance (min 0.15mm))
+	(condition "A.NetName == '+1V1' || A.NetName == '/RP2350B/M_VREG_LX' || A.NetName == '/RP2350B/M_VREG_AVDD' || A.memberOfFootprint('C30') || A.memberOfFootprint('C31') || A.memberOfFootprint('C38') || A.memberOfFootprint('R16') || A.memberOfFootprint('L1') || A.memberOfFootprint('C26')"))
+
+# RP2350 VREG caps sit at the pin tips (reference layout), inside the MCU courtyard; VIN and VOUT caps abut (0.15 mm pad gap) to leave LX its channel; C32 hugs U10 (PSRAM) the same way.
+(rule "VREG caps inside the MCU courtyard"
+	(constraint courtyard_clearance (min -3mm))
+	(condition "(A.Reference == 'U9' && (B.Reference == 'C30' || B.Reference == 'C38')) || (A.Reference == 'C30' && B.Reference == 'C31') || (A.Reference == 'C31' && B.Reference == 'C30') || (A.Reference == 'U10' && B.Reference == 'C32') || (A.Reference == 'C32' && B.Reference == 'U10')"))
+
+# Fine-pitch parts whose own pads sit closer than the Power netclass (PSRAM SON-8 0.5 mm, USB mux, USB-C VBUS/GND pins): footprint geometry, 0.15 mm is fine at JLC.
+(rule "Fine-pitch parts: own pads"
+	(constraint clearance (min 0.15mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U10') && B.memberOfFootprint('U10')) || (A.memberOfFootprint('U13') && B.memberOfFootprint('U13')) || (A.memberOfFootprint('J13') && B.memberOfFootprint('J13')))"))
+
+# Mounting holes and connector shells sit on the board edge by design.
+(rule "Edge parts: mounting holes and connector shells"
+	(constraint edge_clearance (min 0mm))
+	(condition "A.memberOfFootprint('H*') || A.memberOfFootprint('J6') || A.memberOfFootprint('J13')"))
+
+# Edge-mounted connectors and the RM2 module: their library silk outline runs to/over the board edge.
+(rule "Edge-mounted parts: silk at the edge"
+	(constraint silk_clearance (min -10mm))
+	(condition "A.memberOfFootprint('J6') || A.memberOfFootprint('J11') || A.memberOfFootprint('J12') || A.memberOfFootprint('J13') || A.memberOfFootprint('J5') || A.memberOfFootprint('S3') || A.memberOfFootprint('U8')"))
+
+# VREG inductors abut their caps (reference layout): the pin-1 mark is clipped by the cap's solder mask.
+(rule "VREG inductors: pin-1 mark"
+	(constraint silk_clearance (min -1mm))
+	(condition "A.memberOfFootprint('L1')"))
