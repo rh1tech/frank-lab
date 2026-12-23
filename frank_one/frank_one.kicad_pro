@@ -360,6 +360,14 @@
         ""
       ],
       [
+        "four_way_junction|1143000|952500|8c3bb8dc-96d2-44d6-9b25-919ec82f35d4|8e89ee5b-2189-4eca-9a9a-fd76c8457d30|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/bbcd6061-4ba9-4d12-b08d-ddb6ce7d2b48||",
+        ""
+      ],
+      [
+        "four_way_junction|1143000|952500|8c3bb8dc-96d2-44d6-9b25-919ec82f35d4|8e89ee5b-2189-4eca-9a9a-fd76c8457d30|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61||",
+        ""
+      ],
+      [
         "four_way_junction|1143000|952500|8c3bb8dc-96d2-44d6-9b25-919ec82f35d4|ed0de0b2-fefd-460f-9bd2-926a81872b1b|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/bbcd6061-4ba9-4d12-b08d-ddb6ce7d2b48||",
         ""
       ],
@@ -542,6 +550,10 @@
       [
         "power_pin_not_driven|203200|1600200|ae515b24-81a3-4004-adcf-8c1f4b935889|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/cd0bdb7e-4f98-427b-bf6c-8f3efd7f72c3|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/cd0bdb7e-4f98-427b-bf6c-8f3efd7f72c3|",
         "TP3 +1V8: XC6206 VOUT is an Output pin, not Power output"
+      ],
+      [
+        "power_pin_not_driven|2095500|457200|ae515b24-81a3-4004-adcf-8c1f4b935889|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/cd0bdb7e-4f98-427b-bf6c-8f3efd7f72c3|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/cd0bdb7e-4f98-427b-bf6c-8f3efd7f72c3|",
+        "+1V8: XC6206 VOUT is an Output pin, not Power output"
       ],
       [
         "power_pin_not_driven|2197100|876300|ff21e78b-46e7-4673-bfa3-cc7eaa5a25bc|00000000-0000-0000-0000-000000000000|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/234038a0-7aa6-4796-a12c-a2cfd2cf99bc|/8c0b3d8b-46d3-4173-ab1e-a61765f77d61/234038a0-7aa6-4796-a12c-a2cfd2cf99bc|",
@@ -1444,7 +1456,7 @@
     ]
   ],
   "text_variables": {
-    "DATE": "2026-11-25",
+    "DATE": "2026-12-23",
     "NAME": "FRANK One",
     "REVISION": "A",
     "VERSION": "1.00"

@@ -1,0 +1,5 @@
+(version 1)
+# JLCPCB: hole-to-hole 0.5 mm between different nets, 0.254 mm on the same net
+(rule "hole_to_hole_different_nets"
+	(condition "A.Net != B.Net")
+	(constraint hole_to_hole (min 0.5mm)))

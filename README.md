@@ -15,10 +15,15 @@ For production-ready boards, see the main [frank](https://github.com/rh1tech/fra
 | `frank_air` | Work in progress |
 | `frank_core2` | Work in progress — pulled back from the released set |
 | `frank_pga2` | Work in progress — pulled back from the released set: two PGA2350 modules, the dual-die FRANK |
+| `frank_one` | Work in progress — Rev A 1.00, not built yet: RP2350B with RM2 wireless, HDMI, composite, one USB-C |
+| `frank_pga2350` | Work in progress — Rev A 1.00, not built yet: a 2-layer clone of the PGA2350 module, RP2350B with 16 MB flash and 8 MB PSRAM |
 | `frank_zx` | Work in progress — RP2350B, 40-key matrix, ESP-01 |
 | `dino_z80` | Work in progress — pulled back from the released set |
 | `xt8086_beta` | Work in progress — pulled back from the released set |
 | `frank_next_proto` | Prototype — superseded by FRANK Next |
+
+`frank_pico`, a 2-layer Pico 2 clone, has its own repository:
+[rh1tech/frank-pico](https://github.com/rh1tech/frank-pico).
 
 ## Released from this repository
 
