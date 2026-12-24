@@ -1,6 +1,8 @@
-# FRANK Lab
+<a href="https://frank2350.com/"><img src="https://raw.githubusercontent.com/rh1tech/frank/master/.github/frank-banner.svg" alt="FRANK: small boards that run old computers and consoles. frank2350.com, rh1.tech, by Mikhail Matveev" width="100%"></a>
 
-Official page: **[frank.rh1.tech](https://frank.rh1.tech/)** — hub for all FRANK boards and firmware.
+<p align="center"><a href="https://frank2350.com/"><b>frank2350.com</b></a> · <a href="https://frank2350.com/firmware">All firmware</a> · <a href="https://rh1.tech/">rh1.tech</a></p>
+
+# FRANK Lab
 
 Experimental and work-in-progress boards for the [FRANK](https://github.com/rh1tech/frank) hardware emulation platform.
 
@@ -41,7 +43,7 @@ longer maintained here:
 
 Boards released earlier (the first FRANK Next, Core 2U, Core 2 Proto, Old Skool FRANK) are now in
 [rh1tech/frank-archive](https://github.com/rh1tech/frank-archive). Board pages are on
-[frank.rh1.tech](https://frank.rh1.tech/).
+[frank2350.com](https://frank2350.com/).
 
 ## Author
 
